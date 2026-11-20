@@ -34,7 +34,7 @@
 <div class="wrap">
   <header>
     <h1><span class="brand">Duebell Hours</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-10-29 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-11-20 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -52,12 +52,13 @@
         <li>従業員の情報（氏名、社員番号、部署、入社日、週所定労働日数・時間、適用する協定と業種、在籍の状態、備考）</li>
         <li>従業員ごと・月ごとの時間外労働・休日労働・総労働時間の実績と、月の確定の状態</li>
         <li>年次有給休暇の付与（付与日・日数）と取得（取得日・日数・区分）の記録</li>
+        <li>長時間労働者の面接指導の記録（対象の月、本人への通知日、面接指導の日、メモ）</li>
         <li>締め日・統一基準日など、利用者が入れた設定</li>
         <li>自動・手動のバックアップ（データベースと同じ場所の <code>backup</code> フォルダ）</li>
       </ul>
     </li>
     <li>取り込みに使った勤怠 CSV ファイルは読み取るだけで、本アプリが書き換えたり写しを作ったりすることはありません。</li>
-    <li>次回起動時に同じ状態で開く目的で、同意した免責事項の版・列の幅・開いていたデータベースの場所・バックアップの控えの保存先が、本アプリの設定ファイル（<code>duebell_hours.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます。</li>
+    <li>次回起動時に同じ状態で開く目的で、同意した免責事項の版・ウィンドウの位置と大きさ・列の幅・開いていたデータベースの場所・バックアップの控えの保存先が、本アプリの設定ファイル（<code>duebell_hours.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます。</li>
     <li>共有フォルダで使う場合、同時編集を防ぐためのロックファイル（<code>duebell_hours.lock</code>）に、編集中の PC 名・Windows のユーザー名・時刻が書かれます。これは同じフォルダを使う利用者に「誰が編集中か」を示すためだけに使われます。</li>
     <li>これらのファイルが外部へ送信されることはなく、開発者がアクセスすることもできません。</li>
   </ul>
@@ -69,6 +70,7 @@
   <h3>3. ネットワーク・オンラインサービス</h3>
   <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。勤怠クラウドや役所とのデータ連携・電子申請も行いません。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。</p>
+  <p>［ヘルプ］の「G-Works のサイト（シリーズのアプリの一覧）」「Duebell シリーズのアプリ」と、年休タブの Duebell Leave へのリンクは、<strong>利用者が押したときだけ</strong>、既定のブラウザーで G-Works のサイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を、または Microsoft Store アプリで姉妹アプリの製品ページ（開けないときは <code>https://apps.microsoft.com/detail/</code> の同じページ）を開きます。起動時に自動で開くことはありません。Store のページの URL には、本アプリから来たことを示す目印 <code>cid=hoursapp</code> だけが付きます（Microsoft Partner Center のキャンペーン集計に使われます）。本アプリから台帳のデータ・従業員の情報・利用状況などを送ることはありません。開いた先のサイトでの情報の取り扱いは、それぞれのサイトのポリシーに従います。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
@@ -109,12 +111,13 @@
         <li>Employees (name, employee number, department, hire date, scheduled working days and hours, agreement and industry, status, notes)</li>
         <li>Monthly overtime, holiday work and total working hours per employee, and whether each month is closed</li>
         <li>Annual paid leave granted (date, days) and taken (date, days, kind)</li>
+        <li>Records of the doctor's interview for long working hours (the month, the date the employee was notified, the date of the interview, notes)</li>
         <li>Your settings, such as the closing day and the common grant date</li>
         <li>Automatic and manual backups (a <code>backup</code> folder next to the database)</li>
       </ul>
     </li>
     <li>Attendance CSV files are only read; the App neither changes nor copies them.</li>
-    <li>To open the App the way you left it, the version of the accepted disclaimer, column widths, the database location and the second backup folder are stored in the App's settings file (<code>duebell_hours.ini</code>; in the Microsoft Store version, in the App's own storage).</li>
+    <li>To open the App the way you left it, the version of the accepted disclaimer, the window position and size, column widths, the database location and the second backup folder are stored in the App's settings file (<code>duebell_hours.ini</code>; in the Microsoft Store version, in the App's own storage).</li>
     <li>When the database is in a shared folder, a lock file (<code>duebell_hours.lock</code>) records the editing PC's name, the Windows user name and the time, to prevent simultaneous editing. It is used only to show other users of the same folder who is editing.</li>
     <li>These files never leave your device, and the developer cannot access them.</li>
   </ul>
@@ -126,6 +129,7 @@
   <h3>3. Network and online services</h3>
   <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts. It exchanges no data with attendance services or the authorities and files nothing.</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies.</p>
+  <p>Help &gt; "G-Works website (all our apps)", Help &gt; "Duebell series apps" and the Duebell Leave link on the paid leave tab open, <strong>only when you click them</strong>, the G-Works website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser, or a sister app's product page in the Microsoft Store app (or the same page at <code>https://apps.microsoft.com/detail/</code> if the Store app cannot be opened). Nothing is opened at start-up. The Store page address carries only the marker <code>cid=hoursapp</code>, which tells Microsoft Partner Center's campaign report that the visit came from this App. The App sends no ledger data, employee information or usage data. The sites you open have their own privacy policies.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
